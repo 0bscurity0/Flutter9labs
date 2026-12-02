@@ -1,0 +1,10 @@
+# Secrets & Crash Logs
+**/secrets.dart
+hs_err_pid*.log
+replay_pid*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
